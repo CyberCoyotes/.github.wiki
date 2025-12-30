@@ -1,5 +1,3 @@
-# **Guide: Software Installation & Setup**
-
 ## **Introduction**
 
 Every season requires updates to both your computer software and robot code. This guide covers essential software updates for the FRC season that we, FRC 3603, use each season.
